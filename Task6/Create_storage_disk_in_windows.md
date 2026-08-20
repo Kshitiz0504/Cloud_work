@@ -1,6 +1,6 @@
 # Task 7: Creating and Attaching an Additional Data Disk to VM (m1) 💾
 
-**Domain:** Cloud & DevOps Summer Training  
+**Project:** Cloud Infrastructure & DevOps  
 **Objective:** To provision a new Azure Managed Disk, attach it to our existing `m1` Virtual Machine, and initialize/format the disk within the Windows operating system for data storage.
 
 ---

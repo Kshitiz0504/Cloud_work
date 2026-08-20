@@ -1,6 +1,6 @@
 # Task 5: Hosting a Static Website on Azure Storage Account 🗄️🌐
 
-**Domain:** Cloud & DevOps Summer Training  
+**Project:** Cloud Infrastructure & DevOps  
 **Objective:** To create an Azure Storage account, enable the static website hosting feature, upload web files, and access the site globally via the generated public endpoint.
 
 ---

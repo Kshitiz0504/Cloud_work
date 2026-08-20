@@ -1,7 +1,7 @@
 # Task 2: Creating a Microsoft Azure Account ☁️
 
-**Domain:** Cloud & DevOps Summer Training  
-**Objective:** To successfully set up and activate a Microsoft Azure Free Tier account to provision and manage cloud resources for upcoming DevOps tasks.
+**Project:** Cloud Infrastructure & DevOps  
+**Objective:** To successfully set up and activate a Microsoft Azure Free Tier account to provision and manage cloud resources for infrastructure projects.
 
 ---
 

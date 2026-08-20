@@ -1,6 +1,6 @@
 # Task 10: Virtual Networks, Subnets, and VNet Peering 🌐🔗
 
-**Domain:** Cloud & DevOps Summer Training  
+**Project:** Cloud Infrastructure & DevOps  
 **Objective:** To create a custom Virtual Network (`labvnet`) with two isolated subnets (`subnet 1` and `subnet 2`), deploy a Virtual Machine into each subnet, and configure VNet Peering to allow secure communication with another Virtual Network.
 
 ---

@@ -1,6 +1,6 @@
 # Task 9: Scaling Storage, Snapshots, and VM Monitoring 📈💾
 
-**Domain:** Cloud & DevOps Summer Training  
+**Project:** Cloud Infrastructure & DevOps  
 **Objective:** To attach a massive 1TB data disk to the `m1` Virtual Machine, create a point-in-time snapshot of the disk for backup purposes, and configure a CPU metric alert to proactively monitor the VM's health.
 
 ---

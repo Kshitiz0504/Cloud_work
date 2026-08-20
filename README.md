@@ -1,15 +1,15 @@
-# ☁️ CETPA Summer Training – Cloud & DevOps
+# ☁️ Cloud & DevOps Projects – Azure Infrastructure
 
-This repository contains the practical work, assignments, configurations, and documentation completed during the **CETPA Summer Training Program** on **Cloud Computing & DevOps**.
+This repository contains my comprehensive project work, configurations, and documentation on **Cloud Computing & DevOps**.
 
-The training focuses on understanding cloud computing fundamentals and gaining hands-on experience with **Microsoft Azure**, **Virtual Machines, Storage, Networking, Linux commands, Virtual Networks, VNet Peering, Snapshots, File Sharing, and Load Balancing**.
+The project focuses on building practical cloud computing skills and hands-on experience with **Microsoft Azure**, **Virtual Machines, Storage, Networking, Linux commands, Virtual Networks, VNet Peering, Snapshots, File Sharing, and Load Balancing**.
 
 ---
 
 ## 📌 Table of Contents
 
-- [About the Training](#-about-the-training)
-- [Objectives](#-objectives)
+- [About the Project](#-about-this-project)
+- [Project Objectives](#-project-objectives)
 - [Technologies & Tools](#-technologies--tools)
 - [Tasks Completed](#-tasks-completed)
 - [Repository Structure](#-repository-structure)
@@ -23,11 +23,11 @@ The training focuses on understanding cloud computing fundamentals and gaining h
 
 ---
 
-# ☁️ About the Training
+# ☁️ About This Project
 
-**CETPA Summer Training – Cloud & DevOps** was focused on developing practical knowledge of cloud infrastructure and DevOps-related technologies.
+**Cloud & DevOps Infrastructure Projects** focuses on developing practical expertise in cloud infrastructure and DevOps-related technologies.
 
-During the training, different tasks were performed using **Microsoft Azure** to understand how cloud resources are created, configured, connected, secured, and managed.
+Throughout this project, various hands-on implementations were performed using **Microsoft Azure** to understand how cloud resources are created, configured, connected, secured, and managed.
 
 The practical work covers:
 
@@ -49,9 +49,9 @@ The practical work covers:
 
 ---
 
-# 🎯 Objectives
+# 🎯 Project Objectives
 
-The major objectives of this training were:
+The major objectives of this project were:
 
 1. To understand the fundamentals of **Cloud Computing**.
 2. To learn how cloud resources are provisioned and managed.

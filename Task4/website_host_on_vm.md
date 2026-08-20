@@ -1,6 +1,6 @@
 # Task 4: Hosting a Static Website on VM Localhost via RDP 🌐
 
-**Domain:** Cloud & DevOps Summer Training  
+**Project:** Cloud Infrastructure & DevOps  
 **Objective:** To connect to the Azure Virtual Machine using Remote Desktop Protocol (RDP), configure a local web server, and host a static website accessible via `localhost`.
 
 ---

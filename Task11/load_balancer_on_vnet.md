@@ -1,6 +1,6 @@
 # Task 11: Implementing an Azure Public Load Balancer ⚖️🌐
 
-**Domain:** Cloud & DevOps Summer Training  
+**Project:** Cloud Infrastructure & DevOps  
 **Objective:** To provision an Azure Public Load Balancer and configure it to distribute incoming web traffic evenly across two backend Virtual Machines (`m1` and `m2`) located in different subnets (`subnet 1` and `subnet 2`) within `labvnet`.
 
 ---

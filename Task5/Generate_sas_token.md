@@ -1,6 +1,6 @@
 # Task 6: Generating a SAS Token for Secure, Restricted Access 🔐
 
-**Domain:** Cloud & DevOps Summer Training  
+**Project:** Cloud Infrastructure & DevOps  
 **Objective:** To generate a Shared Access Signature (SAS) token on an Azure Storage account to grant temporary, IP-restricted access to storage resources without sharing primary account keys.
 
 ---

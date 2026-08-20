@@ -1,6 +1,6 @@
 # Task 8: Developing a Centralized File Sharing System Between VMs 📁🔗
 
-**Domain:** Cloud & DevOps Summer Training  
+**Project:** Cloud Infrastructure & DevOps  
 **Objective:** To create a centralized file-sharing system between two Virtual Machines (`m1` and `m2`) by utilizing an Azure File Share hosted on our existing `mynewdb` storage account.
 
 ---

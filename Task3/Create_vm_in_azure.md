@@ -1,6 +1,6 @@
 # Task 3: Provisioning a Virtual Machine (m1) on Azure 🖥️
 
-**Domain:** Cloud & DevOps Summer Training  
+**Project:** Cloud Infrastructure & DevOps  
 **Objective:** To provision, configure, and successfully deploy a Virtual Machine named `m1` using the Azure Portal.
 
 ---

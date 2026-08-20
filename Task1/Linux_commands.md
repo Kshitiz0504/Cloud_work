@@ -1,6 +1,6 @@
-# Linux Commands Used
+# Linux Commands Reference
 
-This file contains the Linux commands used while completing the **Linux Search Project** assignment on Kali Linux.
+This file contains the essential Linux commands used in practical cloud infrastructure work and system administration tasks.
 
 ---
 
